@@ -24,7 +24,7 @@ packages = [{include = "tests"}, {include = "scripts"}]
 
 [tool.poetry.dependencies]
 python = ">=3.10,<4.0.0"
-pytest = "^7.4.3"
+pytest = ">=7.4.3,<10.0.0"
 pytest-bdd = "^6.1.1"
 pytest-xdist = "^3.5.0"
 pytest-html = "^4.1.1"
@@ -42,7 +42,7 @@ PyYAML = "^6.0"
 pynvml = "^12.0"
 
 [tool.poetry.group.dev.dependencies]
-black = "^23.12.0"
+black = ">=23.12,<27.0"
 flake8 = "^6.1.0"
 mypy = "^1.7.1"
 
