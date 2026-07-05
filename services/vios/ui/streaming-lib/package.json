@@ -27,7 +27,7 @@
     "@typescript-eslint/parser": "^7.1.0",
     "eslint": "^8.57.0",
     "prettier": "^3.6.2",
-    "rollup": "^4.21.1",
+    "rollup": "^4.62.2",
     "rollup-plugin-dts": "^6.1.1",
     "typedoc": "^0.26.6",
     "typescript": "^5.5.4"
